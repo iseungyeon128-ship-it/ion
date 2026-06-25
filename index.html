@@ -5,17 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>이온 학습 시뮬레이션</title>
   
-  <!-- Tailwind CSS (스타일링) -->
   <script src="https://cdn.tailwindcss.com"></script>
   
-  <!-- Babel (브라우저에서 React JSX 문법을 읽을 수 있게 해줌) -->
   <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
   
-  <!-- React 및 아이콘 라이브러리 로드 설정 -->
   <script type="importmap">
     {
       "imports": {
         "react": "https://esm.sh/react@18.2.0",
+        "react/jsx-runtime": "https://esm.sh/react@18.2.0/jsx-runtime",
         "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
         "lucide-react": "https://esm.sh/lucide-react@0.344.0"
       }
@@ -29,7 +27,6 @@
 <body>
   <div id="root"></div>
 
-  <!-- 메인 시뮬레이션 코드 -->
   <script type="text/babel" data-type="module">
     import React, { useState, useEffect } from 'react';
     import { createRoot } from 'react-dom/client';
@@ -171,7 +168,7 @@
                     )}
                     {forceDiff > 0 && (
                       <>
-                        <p className="text-lg font-bold mb-1">쇳덩어 쪽으로 <span className="text-2xl font-black">{forceDiff}</span> 만큼 힘이 쏠려요!</p>
+                        <p className="text-lg font-bold mb-1">쇳덩어리 쪽으로 <span className="text-2xl font-black">{forceDiff}</span> 만큼 힘이 쏠려요!</p>
                         <span className="flex items-center justify-center text-red-600"><CheckCircle className="w-5 h-5 mr-1" /> '+전하'를 띤 <b>'양이온'</b> 상태입니다.</span>
                       </>
                     )}
